@@ -126,8 +126,8 @@ def test_reporter_writes_timestamped_and_latest_reports(tmp_path: Path) -> None:
             run_at,
         )
 
-    assert paths.new_posts_csv.name == "new_posts_20260601_1930.csv"
-    assert paths.summary_xlsx.name == "summary_20260601_1930.xlsx"
+    assert paths.new_posts_csv.name == "new_posts_20260601_1030.csv"
+    assert paths.summary_xlsx.name == "summary_20260601_1030.xlsx"
     assert (reports_dir / "latest_new_posts_report.xlsx").exists()
     assert (reports_dir / "latest_summary_report.xlsx").exists()
     with paths.new_posts_csv.open("r", encoding="utf-8-sig", newline="") as handle:

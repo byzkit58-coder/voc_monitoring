@@ -86,7 +86,7 @@ def write_monitoring_reports(
     reports_dir: Path,
     run_at: datetime,
 ) -> MonitoringReportPaths:
-    timestamp = run_at.astimezone().strftime("%Y%m%d_%H%M")
+    timestamp = run_at.strftime("%Y%m%d_%H%M")
     new_rows = _new_post_rows(conn, changed_urls)
     summary_rows = _run_summary_rows(conn, stats, run_at)
     new_csv = reports_dir / f"new_posts_{timestamp}.csv"
